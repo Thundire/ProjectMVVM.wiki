@@ -19,8 +19,8 @@ using template:
 
 
 `<ListBox SelectedIndex="0"
-          SelectedValue="{Binding Number}"
-          ItemsSource="{Binding Source={enumToView:EnumBindingSourceExtension common:Numbers}}"/>
+          SelectedItem="{Binding Number}"
+          ItemsSource="{Binding Source={enumToView:EnumBindingSource common:Numbers}}"/>
 `
 
 # EnumConverter
