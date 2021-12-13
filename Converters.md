@@ -1,4 +1,5 @@
-# EnumBindingSourceExtension
+# Enum Converters
+## EnumBindingSourceExtension
 data:
 
 `
@@ -23,7 +24,7 @@ using template:
           ItemsSource="{Binding Source={enumToView:EnumBindingSource common:Numbers}}"/>
 `
 
-# EnumConverter
+## EnumConverter
 data:
 
 `
